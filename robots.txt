@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config/
+Disallow: /cron/
+Disallow: /data/
+Disallow: /includes/
+Disallow: /actions/
+Disallow: /uploads/resources-files/
+
+# Replace the domain below with your live public domain before launch.
+# Example: Sitemap: https://yourdomain.com/sitemap.php
+Sitemap: https://YOUR-DOMAIN/sitemap.php
